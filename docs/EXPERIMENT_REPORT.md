@@ -1,5 +1,7 @@
 # Experiment report: how prompting changes a language model's answers
 
+**Aaditya Bairagi**, B.Tech CSE (AI/ML), Sushila Devi Bansal College of Engineering, Indore. Prepared during an internship as AI Engineer Intern (Generative AI) at Voidmain Technologies.
+
 **Supplying the right context was the only technique that gave correct answers to a question the model could not know.** Few-shot and structured prompts controlled the format well, but they did not add knowledge: the model filled the requested format with invented facts.
 
 ## Setup
