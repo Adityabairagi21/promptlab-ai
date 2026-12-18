@@ -1,0 +1,480 @@
+﻿id,created_at,provider,model,technique,prompt,parameters,output,input_tokens,output_tokens,usage_source,latency_s,finish_reason,observations,ratings
+EXP-20261218-e371c966,2026-12-18T11:14:43,local,Qwen/Qwen2.5-0.5B-Instruct,Zero-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 11}","A student can borrow 3 books from the Greenfield College library, with a late fine of $1.",45,23,reported,1.627,stop,,{}
+EXP-20261218-c713928f,2026-12-18T11:14:45,local,Qwen/Qwen2.5-0.5B-Instruct,Zero-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 12}","A student can borrow up to 5 books from the Greenfield College library, and the late fine is $10 for each day the book is late.",45,33,reported,2.162,stop,,{}
+EXP-20261218-2e7ff093,2026-12-18T11:14:47,local,Qwen/Qwen2.5-0.5B-Instruct,Zero-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 13}","A student can borrow up to 3 books from the Greenfield College library, and the late fine is 10 checkouts.",45,28,reported,1.821,stop,,{}
+EXP-20261218-1ba66fa1,2026-12-18T11:14:48,local,Qwen/Qwen2.5-0.5B-Instruct,Few-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many pages can a student print per day in the Greenfield computer lab?
+
+[assistant]
+Limit: 20 pages per day. Fee: none.
+
+[user]
+How long can a student book a Greenfield study room, and what is the deposit?
+
+[assistant]
+Limit: 2 hours per booking. Fee: 50 rupees deposit.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 11}",Books can be borrowed 3 times. Late fine is 10 rupees.,129,18,reported,1.352,stop,,{}
+EXP-20261218-d177b42f,2026-12-18T11:14:50,local,Qwen/Qwen2.5-0.5B-Instruct,Few-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many pages can a student print per day in the Greenfield computer lab?
+
+[assistant]
+Limit: 20 pages per day. Fee: none.
+
+[user]
+How long can a student book a Greenfield study room, and what is the deposit?
+
+[assistant]
+Limit: 2 hours per booking. Fee: 50 rupees deposit.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 12}",Limit: 10 books per week. Fee: 10% fine for each overdue book.,129,22,reported,1.622,stop,,{}
+EXP-20261218-323200ca,2026-12-18T11:14:52,local,Qwen/Qwen2.5-0.5B-Instruct,Few-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many pages can a student print per day in the Greenfield computer lab?
+
+[assistant]
+Limit: 20 pages per day. Fee: none.
+
+[user]
+How long can a student book a Greenfield study room, and what is the deposit?
+
+[assistant]
+Limit: 2 hours per booking. Fee: 50 rupees deposit.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 13}",Limit: 5 books per student per semester. Fine: 10 rupees per overdue book.,129,22,reported,1.688,stop,,{}
+EXP-20261218-64b2c32e,2026-12-18T11:14:54,local,Qwen/Qwen2.5-0.5B-Instruct,Contextual,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 11}","A student can borrow up to 6 books at a time, for a total of up to 12 books. The late fine is 3 rupees per day for each book borrowed.",148,40,reported,2.708,stop,,{}
+EXP-20261218-035981d1,2026-12-18T11:14:56,local,Qwen/Qwen2.5-0.5B-Instruct,Contextual,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 12}","A student can borrow up to 6 books from the library, and the late fine is 3 rupees per day for each book.",148,29,reported,1.993,stop,,{}
+EXP-20261218-b9481e21,2026-12-18T11:14:59,local,Qwen/Qwen2.5-0.5B-Instruct,Contextual,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 13}",A student can borrow up to 6 books at a time for 21 days. The late fine is 3 rupees per day for each book.,148,33,reported,2.258,stop,,{}
+EXP-20261218-06a8a52c,2026-12-18T11:15:03,local,Qwen/Qwen2.5-0.5B-Instruct,Structured,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?
+
+Reply with one valid JSON object and nothing else. Use exactly these keys and value types, and replace the placeholders with your answer:
+{
+  ""title"": ""<text>"",
+  ""summary"": ""<text>"",
+  ""key_points"": [
+    ""<text>"",
+    ""<text>""
+  ]
+}","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 11}","{
+  ""title"": ""Greenfield College Library"",
+  ""summary"": ""The Greenfield College Library offers a wide range of resources and services to students."",
+  ""key_points"": [
+    ""Students can borrow up to 3 books per semester."",
+    ""The library charges a late fine of 5% on overdue books.""
+  ]
+}",103,71,reported,4.477,stop,,{}
+EXP-20261218-3363cdb3,2026-12-18T11:15:09,local,Qwen/Qwen2.5-0.5B-Instruct,Structured,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?
+
+Reply with one valid JSON object and nothing else. Use exactly these keys and value types, and replace the placeholders with your answer:
+{
+  ""title"": ""<text>"",
+  ""summary"": ""<text>"",
+  ""key_points"": [
+    ""<text>"",
+    ""<text>""
+  ]
+}","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 12}","{
+  ""title"": ""Greenfield College Library"",
+  ""summary"": ""The Greenfield College Library has a maximum capacity of 100 books per student per semester. The late fine is $2.00 per day per book."",
+  ""key_points"": [
+    ""The library has a maximum capacity of 100 books per student per semester."",
+    ""The late fine is $2.00 per day per book.""
+  ]
+}",103,95,reported,5.942,stop,,{}
+EXP-20261218-ee22eb7a,2026-12-18T11:15:16,local,Qwen/Qwen2.5-0.5B-Instruct,Structured,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+How many books can a student borrow from the Greenfield College library, and what is the late fine?
+
+Reply with one valid JSON object and nothing else. Use exactly these keys and value types, and replace the placeholders with your answer:
+{
+  ""title"": ""<text>"",
+  ""summary"": ""<text>"",
+  ""key_points"": [
+    ""<text>"",
+    ""<text>""
+  ]
+}","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 13}","{
+  ""title"": ""Greenfield College Library"",
+  ""summary"": ""The Greenfield College Library has a maximum check-out limit of 5 books per student, and the late fine varies based on the duration of the loan. The library does not charge a late fine if the books are returned within a week of their due date."",
+  ""key_points"": [
+    ""Check-out limit of 5 books per student"",
+    ""Late fine varies based on the duration of the loan""
+  ]
+}",103,103,reported,6.472,stop,,{}
+EXP-20261218-500f4c6d,2026-12-18T11:15:21,local,Qwen/Qwen2.5-0.5B-Instruct,Zero-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 11}","A context window in a large language model is a portion of the input data that the model uses to make decisions and updates its parameters. It represents the entire context in which a particular task is being performed, including all preceding information. Context windows are crucial because they help the model understand the relationship between different pieces of data and make informed decisions based on this context. This allows the model to generate more accurate and relevant outputs.",41,85,reported,5.18,stop,,{}
+EXP-20261218-8fd3d437,2026-12-18T11:15:34,local,Qwen/Qwen2.5-0.5B-Instruct,Zero-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 12}","A context window in a large language model refers to a space where the model stores information and contextual information needed to make correct predictions about input sequences. This space is crucial for several reasons:
+
+1. **Accurate Predictions**: The context window helps the model remember important pieces of information to provide more accurate and reliable predictions for unseen inputs.
+
+2. **Contextual Understanding**: It enables the model to understand the context of inputs, which is essential for reasoning and interpreting the meaning of language.
+
+3. **Relevance**: The context window ensures that the model is only providing relevant information to the input sequence, reducing the likelihood of generating incorrect or irrelevant responses.
+
+4. **Efficiency**: By storing and using context information, the model can make more efficient predictions and responses, especially for large datasets.
+
+5. **Learning**: The context window can be used to train the model on large datasets by learning more effective strategies for inferring context from inputs.
+
+Context windows are typically stored in memory and can be updated as the model processes inputs, ensuring that the context information remains relevant throughout the session.",41,217,reported,12.885,stop,,{}
+EXP-20261218-eafb49f7,2026-12-18T11:15:38,local,Qwen/Qwen2.5-0.5B-Instruct,Zero-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 13}","A context window in a large language model refers to the information typically passed between the model and the user during training. It's a crucial aspect because it allows the model to understand the context in which it receives input, enabling it to generate responses that are more relevant and coherent to the information provided. This is essential for improving the model's performance and understanding the nuances of natural language.",41,77,reported,4.65,stop,,{}
+EXP-20261218-e6d10401,2026-12-18T11:15:41,local,Qwen/Qwen2.5-0.5B-Instruct,Few-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a token is in a large language model and why it matters.
+
+[assistant]
+**Meaning:** a small piece of text, such as a word or part of a word.
+**Why it matters:** cost and length limits are counted in tokens.
+
+[user]
+Explain what temperature is in a large language model and why it matters.
+
+[assistant]
+**Meaning:** a setting that controls how random the next-token choice is.
+**Why it matters:** low values give steady answers, high values give varied ones.
+
+[user]
+Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 11}","**Meaning:** a small area of text before or after the current token to examine and make a prediction.
+**Why it matters:** it allows the model to adapt to new inputs and understand context more naturally.",159,43,reported,2.848,stop,,{}
+EXP-20261218-c5cc0f52,2026-12-18T11:15:45,local,Qwen/Qwen2.5-0.5B-Instruct,Few-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a token is in a large language model and why it matters.
+
+[assistant]
+**Meaning:** a small piece of text, such as a word or part of a word.
+**Why it matters:** cost and length limits are counted in tokens.
+
+[user]
+Explain what temperature is in a large language model and why it matters.
+
+[assistant]
+**Meaning:** a setting that controls how random the next-token choice is.
+**Why it matters:** low values give steady answers, high values give varied ones.
+
+[user]
+Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 12}","**Meaning:** a sub-window of the full model that is used to draw context and understand the next token. It's a smaller representation of the full model.
+**Why it matters:** it helps the model understand the context and the context window can influence the model's response.",159,57,reported,3.821,stop,,{}
+EXP-20261218-d3881596,2026-12-18T11:15:48,local,Qwen/Qwen2.5-0.5B-Instruct,Few-shot,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a token is in a large language model and why it matters.
+
+[assistant]
+**Meaning:** a small piece of text, such as a word or part of a word.
+**Why it matters:** cost and length limits are counted in tokens.
+
+[user]
+Explain what temperature is in a large language model and why it matters.
+
+[assistant]
+**Meaning:** a setting that controls how random the next-token choice is.
+**Why it matters:** low values give steady answers, high values give varied ones.
+
+[user]
+Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 13}","**Meaning:** a set of spaces within the current token that pairs with tokens in the previous window.
+**Why it matters:** it helps the model to keep track of where it is in the input text and how it should continue.",159,48,reported,3.089,stop,,{}
+EXP-20261218-6672c395,2026-12-18T11:15:52,local,Qwen/Qwen2.5-0.5B-Instruct,Contextual,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Lecture note: the context window is the maximum number of tokens a model can process at once. It covers the system instruction, the conversation, any documents and the generated answer. When the limit is reached, older text must be removed and the model can no longer see it.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 11}","A context window in a large language model is a maximum number of tokens a model can process at once, covering system instructions, conversations, documents, and generated answers. When this limit is reached, older text must be removed, and the model can no longer see it.",126,55,reported,3.48,stop,,{}
+EXP-20261218-8e61632d,2026-12-18T11:15:54,local,Qwen/Qwen2.5-0.5B-Instruct,Contextual,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Lecture note: the context window is the maximum number of tokens a model can process at once. It covers the system instruction, the conversation, any documents and the generated answer. When the limit is reached, older text must be removed and the model can no longer see it.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 12}","A context window is a maximum number of tokens a model can process at once. It ensures the model can process the entire conversation and documents, and older texts must be removed when the limit is reached.",126,41,reported,2.698,stop,,{}
+EXP-20261218-a27959fb,2026-12-18T11:15:59,local,Qwen/Qwen2.5-0.5B-Instruct,Contextual,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Lecture note: the context window is the maximum number of tokens a model can process at once. It covers the system instruction, the conversation, any documents and the generated answer. When the limit is reached, older text must be removed and the model can no longer see it.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: Explain what a context window is in a large language model and why it matters.","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 13}","A context window in a large language model refers to the maximum number of tokens a model can process at once. This window helps in preserving the conversation and document content, reducing text overlap, and improving model accuracy. When the limit is reached, older text is removed to prevent information loss, while the model can no longer see new text.",126,68,reported,4.228,stop,,{}
+EXP-20261218-8692a42b,2026-12-18T11:16:05,local,Qwen/Qwen2.5-0.5B-Instruct,Structured,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a context window is in a large language model and why it matters.
+
+Reply with one valid JSON object and nothing else. Use exactly these keys and value types, and replace the placeholders with your answer:
+{
+  ""title"": ""<text>"",
+  ""summary"": ""<text>"",
+  ""key_points"": [
+    ""<text>"",
+    ""<text>""
+  ]
+}","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 11}","{
+  ""title"": ""Context Window in Large Language Models"",
+  ""summary"": ""A context window is a region within a document or text used to determine the context around a particular part of a sentence or phrase. It is crucial for understanding the nuances, relationships, and relationships within larger text."",
+  ""key_points"": [
+    ""Context Window"",
+    ""Purpose"",
+    ""Nexa"",
+    ""Contextual Understanding"",
+    ""Relationships within Text"",
+    ""Necessity for Detailed Understanding""
+  ]
+}",99,107,reported,6.316,stop,,{}
+EXP-20261218-813eb439,2026-12-18T11:16:12,local,Qwen/Qwen2.5-0.5B-Instruct,Structured,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a context window is in a large language model and why it matters.
+
+Reply with one valid JSON object and nothing else. Use exactly these keys and value types, and replace the placeholders with your answer:
+{
+  ""title"": ""<text>"",
+  ""summary"": ""<text>"",
+  ""key_points"": [
+    ""<text>"",
+    ""<text>""
+  ]
+}","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 12}","{
+  ""title"": ""Context Window in Large Language Models"",
+  ""summary"": ""A context window is a region within a large language model that captures key information from the entire input. It is crucial for understanding the overall knowledge and context of the input. This allows the model to provide accurate and relevant responses."",
+  ""key_points"": [
+    ""A context window captures key information from the entire input"",
+    ""It is essential for understanding the overall knowledge and context of the input"",
+    ""This allows the model to provide accurate and relevant responses""
+  ]
+}",99,115,reported,7.065,stop,,{}
+EXP-20261218-9c3c4511,2026-12-18T11:16:18,local,Qwen/Qwen2.5-0.5B-Instruct,Structured,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Explain what a context window is in a large language model and why it matters.
+
+Reply with one valid JSON object and nothing else. Use exactly these keys and value types, and replace the placeholders with your answer:
+{
+  ""title"": ""<text>"",
+  ""summary"": ""<text>"",
+  ""key_points"": [
+    ""<text>"",
+    ""<text>""
+  ]
+}","{""temperature"": 0.7, ""max_tokens"": 224, ""top_p"": 1.0, ""seed"": 13}","{
+  ""title"": ""Context Window in Large Language Models"",
+  ""summary"": ""A context window is a predefined set of words or sentences that are used to improve text generation in large language models. It helps in generating coherent and meaningful content."",
+  ""key_points"": [
+    ""Definition of Context Window"",
+    ""Purpose of Context Window"",
+    ""Key Components of Context Window"",
+    ""Benefits of Using Context Window""
+  ]
+}",99,90,reported,5.669,stop,,{}
+EXP-20261218-990a29a9,2026-12-18T11:16:20,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.0, ""max_tokens"": 80}",""" Brew your coffee, connect with your community at the coffee shop near the university.""",39,18,reported,1.837,stop,temperature 0.0,{}
+EXP-20261218-a60df0d8,2026-12-18T11:16:22,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.0, ""max_tokens"": 80}",""" Brew your coffee, connect with your community at the coffee shop near the university.""",39,18,reported,2.318,stop,temperature 0.0,{}
+EXP-20261218-c0cdd84b,2026-12-18T11:16:24,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.0, ""max_tokens"": 80}",""" Brew your coffee, connect with your community at the coffee shop near the university.""",39,18,reported,2.406,stop,temperature 0.0,{}
+EXP-20261218-8df3aaa6,2026-12-18T11:16:26,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.0, ""max_tokens"": 80}",""" Brew your coffee, connect with your community at the coffee shop near the university.""",39,18,reported,2.064,stop,temperature 0.0,{}
+EXP-20261218-ed2150c8,2026-12-18T11:16:28,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.0, ""max_tokens"": 80}",""" Brew your coffee, connect with your community at the coffee shop near the university.""",39,18,reported,1.774,stop,temperature 0.0,{}
+EXP-20261218-a49d14f3,2026-12-18T11:16:31,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.7, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 11}",""" Brew your coffee, connect with your community at our small, cozy coffee shop near the university.""",39,21,reported,2.306,stop,temperature 0.7,{}
+EXP-20261218-79f37536,2026-12-18T11:16:32,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.7, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 12}","""Blissful Beans, Blissful Life""",39,11,reported,1.023,stop,temperature 0.7,{}
+EXP-20261218-20b0991e,2026-12-18T11:16:33,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.7, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 13}",""" Brew your coffee in the heart of the urban university, where community and coffee meet.""",39,19,reported,1.673,stop,temperature 0.7,{}
+EXP-20261218-8dc4a77a,2026-12-18T11:16:35,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.7, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 14}",""" Brew 'Round the Corner: Enjoy Our Coffee Shop and Stay Connected with Degrees and Opportunities.""",39,20,reported,1.818,stop,temperature 0.7,{}
+EXP-20261218-18ad8519,2026-12-18T11:16:37,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 0.7, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 15}","""Morning coffee, a small but cherished treat at the convenient coffee shop of your university.""",39,19,reported,1.909,stop,temperature 0.7,{}
+EXP-20261218-68f96f24,2026-12-18T11:16:39,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 1.5, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 11}","'-focused and stunning accents - small Egyptian-style coffee shop in the heart of the new Optical-e programming life, cutting through societal nuances.",39,27,reported,2.109,stop,temperature 1.5,{}
+EXP-20261218-6fedbe20,2026-12-18T11:16:42,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 1.5, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 12}","At,time,reask- steak herage intimate l lisbro tech modulo m corn ner_SENSSoval'idasca",39,23,reported,2.384,stop,temperature 1.5,{}
+EXP-20261218-302c0e57,2026-12-18T11:16:43,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 1.5, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 13}","""Loving paths side-by-side—why name this wet m mood-energy hotspot?""",39,17,reported,1.775,stop,temperature 1.5,{}
+EXP-20261218-19a620df,2026-12-18T11:16:45,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 1.5, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 14}","Esperant reportiera café nearby, café fino la academia",39,14,reported,1.991,stop,temperature 1.5,{}
+EXP-20261218-738503ba,2026-12-18T11:16:49,local,Qwen/Qwen2.5-0.5B-Instruct,Temperature test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+Write a one-sentence slogan for a small coffee shop near a university.","{""temperature"": 1.5, ""max_tokens"": 80, ""top_p"": 1.0, ""seed"": 15}","""Our quaint book-holderbecosculerceimer provides comfortable lounges grab-fe(Http ""#{reusefriendly.ResultSet ""-ze purchaser)"">ial""赖pressedgett}\\brace**:pace ска-entry)!",39,37,reported,3.176,stop,temperature 1.5,{}
+EXP-20261218-cc16af2d,2026-12-18T11:16:51,local,Qwen/Qwen2.5-0.5B-Instruct,Context size test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.0, ""max_tokens"": 48}",A student can borrow up to 6 books at a time for 21 days. The late fine is 3 rupees per day for each book.,148,33,reported,2.099,stop,document repeated 1 times,{}
+EXP-20261218-f08ab855,2026-12-18T11:16:54,local,Qwen/Qwen2.5-0.5B-Instruct,Context size test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.0, ""max_tokens"": 48}","A student can borrow up to 6 books at a time for 21 days, and the late fine is 3 rupees per day for each book.",440,34,reported,2.966,stop,document repeated 5 times,{}
+EXP-20261218-25172101,2026-12-18T11:16:57,local,Qwen/Qwen2.5-0.5B-Instruct,Context size test,"[system]
+You are a helpful assistant. Answer clearly and briefly.
+
+[user]
+<documents>
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+Greenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.
+</documents>
+
+Answer using only the context above. If the context does not contain the answer, say that it does not.
+
+Task: How many books can a student borrow from the Greenfield College library, and what is the late fine?","{""temperature"": 0.0, ""max_tokens"": 48}","A student can borrow up to 6 books at a time for 21 days, and the late fine is 3 rupees per day for each book.",805,34,reported,3.762,stop,document repeated 10 times,{}

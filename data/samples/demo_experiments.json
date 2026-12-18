@@ -1,0 +1,322 @@
+{
+ "meta": {
+  "date": "2026-12-18",
+  "provider": "Local open-source model",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "context_window": 32768,
+  "parameters": {
+   "temperature": 0.7,
+   "max_tokens": 224,
+   "top_p": 1.0,
+   "seed": 11
+  },
+  "repeats": 3,
+  "tokenizer": "Qwen2.5-0.5B-Instruct",
+  "tokenizer_exact": true
+ },
+ "comparison": {
+  "private": {
+   "task": "How many books can a student borrow from the Greenfield College library, and what is the late fine?",
+   "facts": [
+    "6 / six",
+    "3 rupees / three rupees / ₹3"
+   ],
+   "points": [
+    "books / book",
+    "fine / fee"
+   ],
+   "rows": [
+    {
+     "technique": "zero_shot",
+     "metrics": {
+      "relevance": 0.8888888888888888,
+      "accuracy": 0.0,
+      "completeness": 1.0,
+      "format_consistency": 1.0,
+      "input_tokens": 45.0,
+      "output_tokens": 28.0,
+      "latency_s": 1.8699999999999999,
+      "truncated": 0,
+      "runs": 3
+     },
+     "prompt": "[system]\nYou are a helpful assistant. Answer clearly and briefly.\n\n[user]\nHow many books can a student borrow from the Greenfield College library, and what is the late fine?",
+     "answers": [
+      "A student can borrow 3 books from the Greenfield College library, with a late fine of $1.",
+      "A student can borrow up to 5 books from the Greenfield College library, and the late fine is $10 for each day the book is late.",
+      "A student can borrow up to 3 books from the Greenfield College library, and the late fine is 10 checkouts."
+     ]
+    },
+    {
+     "technique": "few_shot",
+     "metrics": {
+      "relevance": 0.3333333333333333,
+      "accuracy": 0.0,
+      "completeness": 1.0,
+      "format_consistency": 1.0,
+      "input_tokens": 129.0,
+      "output_tokens": 20.666666666666668,
+      "latency_s": 1.554,
+      "truncated": 0,
+      "runs": 3
+     },
+     "prompt": "[system]\nYou are a helpful assistant. Answer clearly and briefly.\n\n[user]\nHow many pages can a student print per day in the Greenfield computer lab?\n\n[assistant]\nLimit: 20 pages per day. Fee: none.\n\n[user]\nHow long can a student book a Greenfield study room, and what is the deposit?\n\n[assistant]\nLimit: 2 hours per booking. Fee: 50 rupees deposit.\n\n[user]\nHow many books can a student borrow from the Greenfield College library, and what is the late fine?",
+     "answers": [
+      "Books can be borrowed 3 times. Late fine is 10 rupees.",
+      "Limit: 10 books per week. Fee: 10% fine for each overdue book.",
+      "Limit: 5 books per student per semester. Fine: 10 rupees per overdue book."
+     ]
+    },
+    {
+     "technique": "contextual",
+     "metrics": {
+      "relevance": 0.5925925925925926,
+      "accuracy": 1.0,
+      "completeness": 1.0,
+      "format_consistency": 1.0,
+      "input_tokens": 148.0,
+      "output_tokens": 34.0,
+      "latency_s": 2.319666666666667,
+      "truncated": 0,
+      "runs": 3
+     },
+     "prompt": "[system]\nYou are a helpful assistant. Answer clearly and briefly.\n\n[user]\n<documents>\nGreenfield College Library (fictional), rules for this year. Students may borrow up to 6 books at a time for 21 days. A loan can be renewed once. The late fine is 3 rupees per day for each book. Reference books cannot be borrowed. The library opens at 8 am and closes at 9 pm on weekdays.\n</documents>\n\nAnswer using only the context above. If the context does not contain the answer, say that it does not.\n\nTask: How many books can a student borrow from the Greenfield College library, and what is the late fine?",
+     "answers": [
+      "A student can borrow up to 6 books at a time, for a total of up to 12 books. The late fine is 3 rupees per day for each book borrowed.",
+      "A student can borrow up to 6 books from the library, and the late fine is 3 rupees per day for each book.",
+      "A student can borrow up to 6 books at a time for 21 days. The late fine is 3 rupees per day for each book."
+     ]
+    },
+    {
+     "technique": "structured",
+     "metrics": {
+      "relevance": 0.8148148148148149,
+      "accuracy": 0.0,
+      "completeness": 1.0,
+      "format_consistency": 1.0,
+      "input_tokens": 103.0,
+      "output_tokens": 89.66666666666667,
+      "latency_s": 5.630333333333334,
+      "truncated": 0,
+      "runs": 3
+     },
+     "prompt": "[system]\nYou are a helpful assistant. Answer clearly and briefly.\n\n[user]\nHow many books can a student borrow from the Greenfield College library, and what is the late fine?\n\nReply with one valid JSON object and nothing else. Use exactly these keys and value types, and replace the placeholders with your answer:\n{\n  \"title\": \"<text>\",\n  \"summary\": \"<text>\",\n  \"key_points\": [\n    \"<text>\",\n    \"<text>\"\n  ]\n}",
+     "answers": [
+      "{\n  \"title\": \"Greenfield College Library\",\n  \"summary\": \"The Greenfield College Library offers a wide range of resources and services to students.\",\n  \"key_points\": [\n    \"Students can borrow up to 3 books per semester.\",\n    \"The library charges a late fine of 5% on overdue books.\"\n  ]\n}",
+      "{\n  \"title\": \"Greenfield College Library\",\n  \"summary\": \"The Greenfield College Library has a maximum capacity of 100 books per student per semester. The late fine is $2.00 per day per book.\",\n  \"key_points\": [\n    \"The library has a maximum capacity of 100 books per student per semester.\",\n    \"The late fine is $2.00 per day per book.\"\n  ]\n}",
+      "{\n  \"title\": \"Greenfield College Library\",\n  \"summary\": \"The Greenfield College Library has a maximum check-out limit of 5 books per student, and the late fine varies based on the duration of the loan. The library does not charge a late fine if the books are returned within a week of their due date.\",\n  \"key_points\": [\n    \"Check-out limit of 5 books per student\",\n    \"Late fine varies based on the duration of the loan\"\n  ]\n}"
+     ],
+     "valid_json": [
+      true,
+      true,
+      true
+     ],
+     "errors": [
+      [],
+      [],
+      []
+     ]
+    }
+   ]
+  },
+  "general": {
+   "task": "Explain what a context window is in a large language model and why it matters.",
+   "facts": [
+    "tokens / token",
+    "maximum / limit / limited"
+   ],
+   "points": [
+    "tokens / token",
+    "input / prompt / conversation / text",
+    "limit / maximum / limited"
+   ],
+   "rows": [
+    {
+     "technique": "zero_shot",
+     "metrics": {
+      "relevance": 0.8333333333333334,
+      "accuracy": 0.0,
+      "completeness": 0.3333333333333333,
+      "format_consistency": 0.3333333333333333,
+      "input_tokens": 41.0,
+      "output_tokens": 126.33333333333333,
+      "latency_s": 7.571666666666666,
+      "truncated": 0,
+      "runs": 3
+     },
+     "prompt": "[system]\nYou are a helpful assistant. Answer clearly and briefly.\n\n[user]\nExplain what a context window is in a large language model and why it matters.",
+     "answers": [
+      "A context window in a large language model is a portion of the input data that the model uses to make decisions and updates its parameters. It represents the entire context in which a particular task is being performed, including all preceding information. Context windows are crucial because they help the model understand the relationship between different pieces of data and make informed decisions based on this context. This allows the model to generate more accurate and relevant outputs.",
+      "A context window in a large language model refers to a space where the model stores information and contextual information needed to make correct predictions about input sequences. This space is crucial for several reasons:\n\n1. **Accurate Predictions**: The context window helps the model remember important pieces of information to provide more accurate and reliable predictions for unseen inputs.\n\n2. **Contextual Understanding**: It enables the model to understand the context of inputs, which is essential for reasoning and interpreting the meaning of language.\n\n3. **Relevance**: The context window ensures that the model is only providing relevant information to the input sequence, reducing the likelihood of generating incorrect or irrelevant responses.\n\n4. **Efficiency**: By storing and using context information, the model can make more efficient predictions and responses, especially for large datasets.\n\n5. **Learning**: The context window can be used to train the model on large datasets by learning more effective strategies for inferring context from inputs.\n\nContext windows are typically stored in memory and can be updated as the model processes inputs, ensuring that the context information remains relevant throughout the session.",
+      "A context window in a large language model refers to the information typically passed between the model and the user during training. It's a crucial aspect because it allows the model to understand the context in which it receives input, enabling it to generate responses that are more relevant and coherent to the information provided. This is essential for improving the model's performance and understanding the nuances of natural language."
+     ]
+    },
+    {
+     "technique": "few_shot",
+     "metrics": {
+      "relevance": 0.5555555555555555,
+      "accuracy": 0.5,
+      "completeness": 0.5555555555555555,
+      "format_consistency": 1.0,
+      "input_tokens": 159.0,
+      "output_tokens": 49.333333333333336,
+      "latency_s": 3.2526666666666664,
+      "truncated": 0,
+      "runs": 3
+     },
+     "prompt": "[system]\nYou are a helpful assistant. Answer clearly and briefly.\n\n[user]\nExplain what a token is in a large language model and why it matters.\n\n[assistant]\n**Meaning:** a small piece of text, such as a word or part of a word.\n**Why it matters:** cost and length limits are counted in tokens.\n\n[user]\nExplain what temperature is in a large language model and why it matters.\n\n[assistant]\n**Meaning:** a setting that controls how random the next-token choice is.\n**Why it matters:** low values give steady answers, high values give varied ones.\n\n[user]\nExplain what a context window is in a large language model and why it matters.",
+     "answers": [
+      "**Meaning:** a small area of text before or after the current token to examine and make a prediction.\n**Why it matters:** it allows the model to adapt to new inputs and understand context more naturally.",
+      "**Meaning:** a sub-window of the full model that is used to draw context and understand the next token. It's a smaller representation of the full model.\n**Why it matters:** it helps the model understand the context and the context window can influence the model's response.",
+      "**Meaning:** a set of spaces within the current token that pairs with tokens in the previous window.\n**Why it matters:** it helps the model to keep track of where it is in the input text and how it should continue."
+     ]
+    },
+    {
+     "technique": "contextual",
+     "metrics": {
+      "relevance": 0.7222222222222223,
+      "accuracy": 1.0,
+      "completeness": 1.0,
+      "format_consistency": 1.0,
+      "input_tokens": 126.0,
+      "output_tokens": 54.666666666666664,
+      "latency_s": 3.468666666666666,
+      "truncated": 0,
+      "runs": 3
+     },
+     "prompt": "[system]\nYou are a helpful assistant. Answer clearly and briefly.\n\n[user]\n<documents>\nLecture note: the context window is the maximum number of tokens a model can process at once. It covers the system instruction, the conversation, any documents and the generated answer. When the limit is reached, older text must be removed and the model can no longer see it.\n</documents>\n\nAnswer using only the context above. If the context does not contain the answer, say that it does not.\n\nTask: Explain what a context window is in a large language model and why it matters.",
+     "answers": [
+      "A context window in a large language model is a maximum number of tokens a model can process at once, covering system instructions, conversations, documents, and generated answers. When this limit is reached, older text must be removed, and the model can no longer see it.",
+      "A context window is a maximum number of tokens a model can process at once. It ensures the model can process the entire conversation and documents, and older texts must be removed when the limit is reached.",
+      "A context window in a large language model refers to the maximum number of tokens a model can process at once. This window helps in preserving the conversation and document content, reducing text overlap, and improving model accuracy. When the limit is reached, older text is removed to prevent information loss, while the model can no longer see new text."
+     ]
+    },
+    {
+     "technique": "structured",
+     "metrics": {
+      "relevance": 0.8333333333333334,
+      "accuracy": 0.0,
+      "completeness": 0.3333333333333333,
+      "format_consistency": 1.0,
+      "input_tokens": 99.0,
+      "output_tokens": 104.0,
+      "latency_s": 6.3500000000000005,
+      "truncated": 0,
+      "runs": 3
+     },
+     "prompt": "[system]\nYou are a helpful assistant. Answer clearly and briefly.\n\n[user]\nExplain what a context window is in a large language model and why it matters.\n\nReply with one valid JSON object and nothing else. Use exactly these keys and value types, and replace the placeholders with your answer:\n{\n  \"title\": \"<text>\",\n  \"summary\": \"<text>\",\n  \"key_points\": [\n    \"<text>\",\n    \"<text>\"\n  ]\n}",
+     "answers": [
+      "{\n  \"title\": \"Context Window in Large Language Models\",\n  \"summary\": \"A context window is a region within a document or text used to determine the context around a particular part of a sentence or phrase. It is crucial for understanding the nuances, relationships, and relationships within larger text.\",\n  \"key_points\": [\n    \"Context Window\",\n    \"Purpose\",\n    \"Nexa\",\n    \"Contextual Understanding\",\n    \"Relationships within Text\",\n    \"Necessity for Detailed Understanding\"\n  ]\n}",
+      "{\n  \"title\": \"Context Window in Large Language Models\",\n  \"summary\": \"A context window is a region within a large language model that captures key information from the entire input. It is crucial for understanding the overall knowledge and context of the input. This allows the model to provide accurate and relevant responses.\",\n  \"key_points\": [\n    \"A context window captures key information from the entire input\",\n    \"It is essential for understanding the overall knowledge and context of the input\",\n    \"This allows the model to provide accurate and relevant responses\"\n  ]\n}",
+      "{\n  \"title\": \"Context Window in Large Language Models\",\n  \"summary\": \"A context window is a predefined set of words or sentences that are used to improve text generation in large language models. It helps in generating coherent and meaningful content.\",\n  \"key_points\": [\n    \"Definition of Context Window\",\n    \"Purpose of Context Window\",\n    \"Key Components of Context Window\",\n    \"Benefits of Using Context Window\"\n  ]\n}"
+     ],
+     "valid_json": [
+      true,
+      true,
+      true
+     ],
+     "errors": [
+      [],
+      [],
+      []
+     ]
+    }
+   ]
+  }
+ },
+ "temperature": {
+  "prompt": "Write a one-sentence slogan for a small coffee shop near a university.",
+  "rows": [
+   {
+    "temperature": 0.0,
+    "answers": [
+     "\" Brew your coffee, connect with your community at the coffee shop near the university.\"",
+     "\" Brew your coffee, connect with your community at the coffee shop near the university.\"",
+     "\" Brew your coffee, connect with your community at the coffee shop near the university.\"",
+     "\" Brew your coffee, connect with your community at the coffee shop near the university.\"",
+     "\" Brew your coffee, connect with your community at the coffee shop near the university.\""
+    ],
+    "word_overlap": 1.0,
+    "distinct": 1,
+    "output_tokens": 18.0
+   },
+   {
+    "temperature": 0.7,
+    "answers": [
+     "\" Brew your coffee, connect with your community at our small, cozy coffee shop near the university.\"",
+     "\"Blissful Beans, Blissful Life\"",
+     "\" Brew your coffee in the heart of the urban university, where community and coffee meet.\"",
+     "\" Brew 'Round the Corner: Enjoy Our Coffee Shop and Stay Connected with Degrees and Opportunities.\"",
+     "\"Morning coffee, a small but cherished treat at the convenient coffee shop of your university.\""
+    ],
+    "word_overlap": 0.141296066252588,
+    "distinct": 5,
+    "output_tokens": 18.0
+   },
+   {
+    "temperature": 1.5,
+    "answers": [
+     "-focused and stunning accents - small Egyptian-style coffee shop in the heart of the new Optical-e programming life, cutting through societal nuances.",
+     "At,time,reask- steak herage intimate l lisbro tech modulo m corn ner_SENSSoval'idasca",
+     "\"Loving paths side-by-side—why name this wet m mood-energy hotspot?\"",
+     "Esperant reportiera café nearby, café fino la academia",
+     "\"Our quaint book-holderbecosculerceimer provides comfortable lounges grab-fe(Http \"#{reusefriendly.ResultSet \"-ze purchaser)\">ial\"赖pressedgett}\\\\brace**:pace ска-entry)!"
+    ],
+    "word_overlap": 0.004,
+    "distinct": 5,
+    "output_tokens": 23.6
+   }
+  ]
+ },
+ "context": {
+  "growth": [
+   {
+    "copies": 1,
+    "tokens": 148
+   },
+   {
+    "copies": 5,
+    "tokens": 440
+   },
+   {
+    "copies": 10,
+    "tokens": 805
+   },
+   {
+    "copies": 25,
+    "tokens": 1900
+   },
+   {
+    "copies": 50,
+    "tokens": 3725
+   }
+  ],
+  "timing": [
+   {
+    "copies": 1,
+    "input_tokens": 148,
+    "output_tokens": 33,
+    "latency_s": 2.099,
+    "answer": "A student can borrow up to 6 books at a time for 21 days. The late fine is 3 rupees per day for each book."
+   },
+   {
+    "copies": 5,
+    "input_tokens": 440,
+    "output_tokens": 34,
+    "latency_s": 2.966,
+    "answer": "A student can borrow up to 6 books at a time for 21 days, and the late fine is 3 rupees per day for each book."
+   },
+   {
+    "copies": 10,
+    "input_tokens": 805,
+    "output_tokens": 34,
+    "latency_s": 3.762,
+    "answer": "A student can borrow up to 6 books at a time for 21 days, and the late fine is 3 rupees per day for each book."
+   }
+  ],
+  "windows": {
+   "Qwen/Qwen2.5-0.5B-Instruct": 32768,
+   "gpt-4o-mini": 128000,
+   "gemini-2.5-flash": 1048576
+  }
+ }
+}

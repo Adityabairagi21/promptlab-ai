@@ -1,0 +1,31 @@
+[theme]
+base = "dark"
+primaryColor = "#f2883a"
+blueColor = "#8f7cf7"
+blueBackgroundColor = "#211e33"
+blueTextColor = "#cfc7ff"
+backgroundColor = "#121316"
+secondaryBackgroundColor = "#1b1c21"
+textColor = "#e9e7e2"
+borderColor = "#2d2e36"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+baseFontSize = 15
+font = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap, sans-serif"
+headingFont = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap, monospace"
+
+[theme.sidebar]
+backgroundColor = "#0e0f12"
+secondaryBackgroundColor = "#1b1c21"
+
+[server]
+fileWatcherType = "none"
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
